@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+</head>
+<body>
+    <h1>CSS:External vs Internal vs Lnline</h1>
+
+    <p>open DevTools and inspect each box to see where the style come from.</p>
+    
+    <h2>External CSS</h2>
+    <P> Styled by internal CSS from styles .css</P>
+    <h2>Internal CSS</h2>
+    <p style="background-color: yellow;">styled by internal CSS in the &lt;style&gt;tag of this page</p>
+    <h2>Inline CSS</h2>
+    <p style="background-color: green;">styled by inline CSS via the style=""attribute on the element</p>
+    <h2>specificity shoudown (who wins)</h2>
+    <P>The same element is targeted by external,internal,and inline rules:</P>
+    <ul>
+    <li>External sets is to<b> blue</b> </li>
+    <li>Internal tries to make it<b> green</li>
+    <li>Inline forces it to <b>red</b>
+    
+</ul>
+</body>
+</html>
